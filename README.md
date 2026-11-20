@@ -3,10 +3,17 @@
 ### [Pumpkin Cultivar Identifier](https://pumpkinai2.web.app/) (Senior Capstone Project - Proprietary Source Code)
   *Built an AI-powered web application to identify pumpkin cultivars based on a photo.*
   * *Client:* [Michael Bopp (@wooki3furball)](https://github.com/wooki3furball) for Braeutigam Orchards in Belleville, IL
-  * *My Role:* Frontend Developer
-  * *Tech Stack:* JavaScript, HTML/CSS, Bootstrap 5, Google Maps API, Firebase, GCP, TensorBoard
-  * *Collaborated On:* Python, Flask, Roboflow
-  * *Key Contribution:* Spearheaded the project's Scrum lifecycle by authoring the initial planning documentation and backlog; dynamically re-prioritized project epics to prevent bottlenecks and keep deliverables on track. Designed the frontend user interface, provisioned the initial GCP development environment, integrated the Google Maps API, and assisted with data labeling, model performance metrics, backend TensorBoard integration, and AI hyperparameter grid search.
+  * *My Role:* Frontend Developer, Scrum Lead, Documentation & Testing Lead
+  * *Tech Stack:* JavaScript, Python, Flask, HTML/CSS, Bootstrap 5, Jest, Google Maps API, Firebase, GCP, TensorBoard, Roboflow
+  * *Collaborated On:* Docker, Dolt
+
+#### Key Contributions
+- Designed the frontend user interface and integrated the Google Maps API to plot identified pumpkins as map markers
+- Contributed 281 Jest tests to a collaborative suite of 373 tests, helping achieve 99% line coverage and 95% branch coverage across site scripts, including upload, HEIC conversion, map popups, ratings, and randomized coordinates
+- Provisioned the GCP environment and authored a from-scratch deployment guide covering the Dolt database VM, Docker, Cloud Run, Firebase Hosting, Cloudflare Turnstile, and Google OAuth
+- Ran two rounds of user testing (14 and 13 respondents): reported bugs fell from 50% to 16.7% and "would use again" rose from 85.7% to 100%
+- Supported the ML pipeline through data labeling, model performance metrics, TensorBoard integration, and hyperparameter grid search
+- Led the Scrum lifecycle: wrote the planning documentation and backlog, and re-prioritized epics to prevent bottlenecks and keep deliverables on track
 
 ---
 
