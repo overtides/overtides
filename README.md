@@ -19,12 +19,21 @@
 
 Here are the projects I have worked on hosted by other developers:
 
-* **[Mission Demolition](https://github.com/27Tsogjan/Mission-Demolition)** – Hosted by [@27Tsogjan](https://github.com/27Tsogjan)
-  * *My Role:* Generalist Game Programmer
-  * *Tech Stack:* C#, Unity
-  * *Key Contribution:* Built all the scripts.
+### [Vengeance](https://github.com/27Tsogjan/Final-Project) – Hosted by [@27Tsogjan](https://github.com/27Tsogjan)
+*My Role:* Generalist Game Programmer  
+*Tech Stack:* C#, Unity
 
-* **[Space-SHMUP](https://github.com/27Tsogjan/Space-SHMUP)** – Hosted by [@27Tsogjan](https://github.com/27Tsogjan)
-  * *My Role:* Generalist Game Programmer
-  * *Tech Stack:* C#, Unity
-  * *Key Contribution:* Built all the scripts.
+**Key Contributions**
+- Built the foundational game scripts and systems.
+- Designed and implemented the Inventory, Shop UI, and Health Systems.
+- Collaborated with a teammate on debugging and bug fixes.
+
+### [Space-SHMUP](https://github.com/27Tsogjan/Space-SHMUP) – Hosted by [@27Tsogjan](https://github.com/27Tsogjan)
+*My Role:* Generalist Game Programmer  
+*Tech Stack:* C#, Unity  
+*Key Contribution:* Built all the scripts.
+
+### [Mission Demolition](https://github.com/27Tsogjan/Mission-Demolition) – Hosted by [@27Tsogjan](https://github.com/27Tsogjan)
+*My Role:* Generalist Game Programmer  
+*Tech Stack:* C#, Unity  
+*Key Contribution:* Built all the scripts.
