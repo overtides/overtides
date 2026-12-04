@@ -29,7 +29,7 @@ Here are the projects I have worked on hosted by other developers:
 - **My Role:** Generalist Game Programmer
 - **Key Contributions:**
   - Wrote the C# gameplay scripts, adapting a few tutorial scripts into the codebase
-  - Designed and implemented the inventory system, shop UI, and health system
+  - Designed and implemented the inventory system and shop UI.
   - Built the battle system, starting from a tutorial and adapting it to the rest of the game
   - Collaborated with a teammate who builds on and edits the scripts, debugging and fixing bugs together
  
