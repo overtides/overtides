@@ -13,7 +13,7 @@
 - Provisioned the GCP environment and authored a from-scratch deployment guide covering the Dolt database VM, Docker, Cloud Run, Firebase Hosting, Cloudflare Turnstile, and Google OAuth
 - Ran two rounds of user testing (14 and 13 respondents): reported bugs fell from 50% to 16.7% and "would use again" rose from 85.7% to 100%
 - Supported the ML pipeline through data labeling, model performance metrics, TensorBoard integration, and hyperparameter grid search
-- Led the Scrum lifecycle: wrote the planning documentation and backlog, and re-prioritized epics to prevent bottlenecks and keep deliverables on track
+- Led the Scrum lifecycle by authoring project planning documentation, maintaining and prioritizing the development backlog, and re-prioritizing epics to prevent bottlenecks; organized the GitHub handoff documentation, including the deployment guide, frontend functionality inventory, future enhancements, and a two-semester roadmap to support the incoming team's transition
 
 ---
 
