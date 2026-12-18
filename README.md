@@ -19,23 +19,17 @@ Built an AI-powered web application that identifies pumpkin cultivars from a pho
 
 ---
 
-Here are the projects I have worked on hosted by other developers:
+Here is an additional project I've contributed to that is hosted under another developer's GitHub account.
 
 ### [Vengeance](https://github.com/27Tsogjan/Final-Project) – Hosted by [@27Tsogjan](https://github.com/27Tsogjan)
 
-- **Context:** CS382 final project, team project (in progress)
+- **Context:** CS382 final project, team project
 - **Tech Stack:** C#, Unity
 - **Overview:** Dungeon crawler built in Unity
 - **My Role:** Generalist Game Programmer
 - **Key Contributions:**
-  - Wrote the C# gameplay scripts, adapting a few tutorial scripts into the codebase
-  - Designed and implemented the inventory system and shop UI.
+  - Wrote most of the C# gameplay scripts, adapting a few tutorial scripts into the codebase
+  - Designed and implemented the inventory system and shop from scratch.
   - Built the battle system, starting from a tutorial and adapting it to the rest of the game
   - Collaborated with a teammate who builds on and edits the scripts, debugging and fixing bugs together
- 
-### [Space SHMUP](https://github.com/27Tsogjan/Space-SHMUP) – Hosted by [@27Tsogjan](https://github.com/27Tsogjan)
- 
-- **Context:** CS382 Project 3, team project. Repo hosted by a teammate, who committed my scripts from a private repo
-- **Tech Stack:** C#, Unity
-- **Overview:** Vertical space shoot-'em-up built from the chapter 32 tutorial in *Introduction to Game Design, Prototyping, and Development*
-- **My Additions:** Wrote the scoring system, game over screen, and Enemy_5
+  - Wrote the project's full README, documenting gameplay systems (inventory, equipment, shop, monster drops, room rewards), controls, scene structure, and asset credits.
